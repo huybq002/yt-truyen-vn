@@ -63,6 +63,8 @@ Cách viết kịch bản, tọa độ, vùng an toàn: xem `SKILL.md`.
 
 ## Giấy phép
 
+Tác giả: **Lương Việt Hoàng** (kênh TikTok [@tinnoihong](https://www.tiktok.com/@tinnoihong)).
+
 Mã và hình vẽ: MIT, dùng thương mại thoải mái, giữ lại tệp `LICENSE`. Phông: SIL OFL 1.1. Âm thanh: CC0. Chi tiết ở `GHI-CONG.md`.
 
 Đừng dùng bộ này để làm tin giả hoặc nhái giọng người chưa đồng ý. Khi đăng nhớ bật nhãn nội dung AI.
