@@ -57,6 +57,7 @@ Clip nằm ở `/tmp/clip/mau_cho-noi.mp4`.
 - `xuong/kenh.js`: tên kênh, ID, ảnh đại diện.
 - `xuong/thuong_hieu.css`: màu và phông.
 - `xuong/2d/dien_vien.js`: thêm nhân vật riêng; dàn nhân vật series làng quê miền Tây ở `tin/nhan-vat-lang-que.md`.
+- Bảng xem trước vẽ bằng SVG: `anh/nhan-vat-lang-que-xem-truoc.svg`.
 - Giọng: ghi tên một giọng có sẵn của VieNeu-TTS vào dòng `giong`, hoặc tạo mẫu nói nhanh bằng `tao_mau_giong.py`.
 
 Cách viết kịch bản, tọa độ, vùng an toàn: xem `SKILL.md`.
