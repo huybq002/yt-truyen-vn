@@ -72,3 +72,9 @@ Mã và hình vẽ: MIT, dùng thương mại thoải mái, giữ lại tệp `L
 ---
 
 **English:** Code-only 2D cartoon toolkit for vertical videos with Vietnamese scenery, Vietnamese TTS, word-timed captions and CC0 sound effects. Works as a Claude skill or from the command line. MIT licensed.
+
+## Quy trình YouTube cho truyện dài
+
+Repo này tích hợp thêm skill dự án [yt-truyen-vn](.agents/skills/yt-truyen-vn/SKILL.md) để phát triển truyện hoạt hình đời thường cho YouTube: từ ý tưởng, kịch bản, chia cảnh và dựng thử đến chuẩn bị tiêu đề, ảnh thu nhỏ và metadata. Skill có thể phối hợp với các skill `youtube-agent` khi plugin đó được cài và khả dụng; repo không bao gồm plugin hay tài khoản YouTube, và không tự đăng video.
+
+Bộ dựng gốc vẫn hướng tới video dọc 1080×1920, 30 fps. Với tác phẩm khoảng 10 phút, nên chia thành nhiều phân đoạn, kiểm tra từng đoạn rồi ghép và đo thời lượng thực tế. Video ngang 16:9 cần phát triển thêm bố cục và quy trình render; hiện chưa được hỗ trợ sẵn.
